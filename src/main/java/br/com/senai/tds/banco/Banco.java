@@ -5,7 +5,6 @@
 package br.com.senai.tds.banco;
 
 import br.com.senai.tds.banco.model.Pessoa;
-import java.time.LocalDateTime;
 
 /**
  *
@@ -27,7 +26,6 @@ public class Banco {
         p1.setContato("12345678");
         p1.setCpf("123-456-789-01");
         p1.setDataDeNascimento("13/05/1996");
-        //p1.setDataCadastro(LocalDateTime.now());
         
         Pessoa p2 = new Pessoa();
         p2.setNome("Beltrano");
